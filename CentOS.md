@@ -1,5 +1,5 @@
 # Ruby
-## Anyenv
+## Local
 Ruby 2.2.0をanyenv, rbenvでインストール
 
 https://gist.github.com/nownabe/4c110f4b59b7fcd69161
