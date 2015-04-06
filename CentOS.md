@@ -9,10 +9,8 @@ curl -sSLf https://gist.githubusercontent.com/nownabe/4c110f4b59b7fcd69161/raw/7
 ```
 
 ## System
-RbenvでRuby 2.2.0をシステムグローバルにインストール
-
-https://gist.github.com/nownabe/8c40102bfd1c4ad0eb34
+RbenvでRuby 2.2.1をシステムグローバルにインストール
 
 ```bash
-curl -sSLf https://gist.githubusercontent.com/nownabe/8c40102bfd1c4ad0eb34/raw/befa6d0b4d34917a6eb72efdd68d61e34dd9edf6/install_system_rbenv.sh | bash
+curl -sSLf https://raw.githubusercontent.com/nownabe/dotfiles/master/scripts/install_rbenv-system_centos7.sh | bash
 ```
