@@ -2,6 +2,8 @@
 ## Local
 Ruby 2.2.0をanyenv, rbenvでインストール
 
+bzip2
+
 https://gist.github.com/nownabe/4c110f4b59b7fcd69161
 
 ```bash
