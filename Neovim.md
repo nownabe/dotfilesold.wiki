@@ -9,3 +9,10 @@ pip install neovim
 
 sudo dnf install the_silver_searcher
 ```
+
+Ripgrep
+
+```bash
+sudo dnf install rust cargo
+cargo install ripgrep
+```
