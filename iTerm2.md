@@ -1,0 +1,1 @@
+https://github.com/aseom/dotfiles/blob/master/osx/iterm2/iceberg.itermcolors
