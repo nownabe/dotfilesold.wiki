@@ -1,4 +1,6 @@
-```
+# Fedora
+
+```bash
 pyenv install 3.6.2
 sudo dnf install python3-neovim
 pip install neovim
@@ -15,4 +17,11 @@ Ripgrep
 ```bash
 sudo dnf install rust cargo
 cargo install ripgrep
+```
+
+# Mac
+```bash
+brew install neovim/neovim/neovim
+brew install ripgrep
+pip install neovim
 ```
